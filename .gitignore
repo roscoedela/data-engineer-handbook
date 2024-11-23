@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -136,3 +137,7 @@ dump.sql
 
 postgres-data/*
 homework/your_username
+=======
+.idea/
+.DS_Store
+>>>>>>> origin/main
